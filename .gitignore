@@ -1,0 +1,14 @@
+# Datasets (never commit GTSRB images)
+data/*
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model artifacts
+*.pth
+*.pt
